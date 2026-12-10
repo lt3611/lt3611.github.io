@@ -1,5 +1,5 @@
 {
-  "version": "3.0.3",
-  "url": "https://aka.doubaocdn.com/s/olUfbOKFdZ",
-  "notes": "五页合并版；检查更新走 GitHub API"
+  "version": "3.1.0",
+  "url": "https://aka.doubaocdn.com/s/UgziwRUpBZ",
+  "notes": "去掉记账顶部三段页签；设置改记账/日历/导航共用（右上角竖三点）；日历与导航照网页重排；设置弹框独立窗口，修白天切换与检查更新"
 }
