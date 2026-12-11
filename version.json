@@ -1,5 +1,5 @@
 {
-  "version": "3.4.8",
-  "url": "https://aka.doubaocdn.com/s/rWYSm9xSkp",
-  "notes": "浏览器设置新增显示模式：正常 / 全屏，默认正常；日历月历文字整体放大一档"
+  "version": "3.4.9",
+  "url": "https://aka.doubaocdn.com/s/QCmKR09y30",
+  "notes": "导航页空分组也有搜索条；天气小时卡片常驻 + 接口兜底；近日预报白天夜间靠右；日历倒计时改真实天数；设置里分组和链接可改名删除"
 }
