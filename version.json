@@ -1,5 +1,5 @@
 {
-  "version": "3.3.8",
-  "url": "https://aka.doubaocdn.com/s/Ri00y77nE8",
-  "notes": "原生过滤引擎默认关闭，去广告回到 3.3.5 的内置规则，点网站不再闪退；导航页顶部新增「上次闪退」卡片，不进浏览器也能看到崩溃摘要，点开有完整记录、机型、ABI 与引擎自检，可一键复制；想去广告引擎可在去广告面板手动打开，出问题能原地关回"
+  "version": "3.3.9",
+  "url": "https://aka.doubaocdn.com/s/hLNnTdvBFI",
+  "notes": "闪退根因修掉：网页拦截回调在 WebView 后台线程，里面读了 wv.url 触发 checkThread 崩溃；改为主线程维护网址副本，拦截里不再调用任何 WebView 方法，并整段加兜底。去广告引擎恢复默认开启"
 }
