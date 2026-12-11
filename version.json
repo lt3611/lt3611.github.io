@@ -1,5 +1,5 @@
 {
-  "version": "3.4.9",
-  "url": "https://aka.doubaocdn.com/s/QCmKR09y30",
-  "notes": "导航页空分组也有搜索条；天气小时卡片常驻 + 接口兜底；近日预报白天夜间靠右；日历倒计时改真实天数；设置里分组和链接可改名删除"
+  "version": "3.4.10",
+  "url": "https://aka.doubaocdn.com/s/4YiWEsihVk",
+  "notes": "网址选区直接打开；加载遮罩提示；下载项长按删除+详情可全选；云存储页捐赠支持（腾讯云存储）；设置内使用说明"
 }
