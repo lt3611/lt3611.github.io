@@ -1,5 +1,5 @@
 {
-  "version": "3.4.4",
-  "url": "https://aka.doubaocdn.com/s/tIiZ6eUFve",
-  "notes": "链接一律在 App 内打开（含长按选字浏览、分享菜单）；视频全屏不再跳回天气页；新标签页按钮改为回收藏页；收藏页顶部常驻搜索条，可输文字或粘贴网址"
+  "version": "3.4.5",
+  "url": "https://aka.doubaocdn.com/s/xVki2urIj4",
+  "notes": "搜索条挪进卡片并缩小不裁字；点「网页N」弹全部标签；选字菜单改为「新标签页打开/翻译」；新增整页翻译与划词翻译；新增请求桌面版网站（切桌面 UA 重载）"
 }
