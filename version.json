@@ -1,5 +1,5 @@
 {
-  "version": "3.4.10",
-  "url": "https://aka.doubaocdn.com/s/4YiWEsihVk",
-  "notes": "网址选区直接打开；加载遮罩提示；下载项长按删除+详情可全选；云存储页捐赠支持（腾讯云存储）；设置内使用说明"
+  "version": "3.4.11",
+  "url": "https://aka.doubaocdn.com/s/gEoXXI6WCN",
+  "notes": "修浏览器加载慢：去广告判定加缓存、超时降到80ms即放行、引擎关闭时不再查旧规则表、规则预热移到后台；页面有内容即撤加载遮罩"
 }
