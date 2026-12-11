@@ -1,5 +1,5 @@
 {
-  "version": "3.3.4",
-  "url": "https://aka.doubaocdn.com/s/gPUZH1pIH1",
-  "notes": "规则只留站点级，全站通用选择器自动丢弃，内置规则删掉宽泛选择器；去广告面板加「本网站不使用规则」开关；脚本支持一键搜索安装（GreasyFork + .user.js 直链），补 GM_xmlhttpRequest；取消长按隐藏元素，恢复网页原生选字菜单；拦截网页唤起外部 App；网页视频支持全屏播放并自动横屏、UA 去掉 wv、target=_blank 在 App 内开新标签；新增网页下载，带进度、完成后可打开、更多菜单可查下载文件"
+  "version": "3.3.5",
+  "url": "https://aka.doubaocdn.com/s/ivF3K8jMJQ",
+  "notes": "下载改走系统下载器，文件落在系统 Download 文件夹、通知栏有进度、点通知即打开，App 内下载列表显示进度与大小；脚本一键搜索改用真实网页加载 GreasyFork，绕开 403，安装后自动填 @match；点小房子改为收起浏览器并保留标签，导航页出现「继续浏览」入口，收起时点新网址在原浏览器里开新标签；选中文字点浏览、打开链接都在 App 内开新标签，不再跳系统浏览器"
 }
