@@ -1,5 +1,5 @@
 {
-  "version": "3.3.9",
-  "url": "https://aka.doubaocdn.com/s/hLNnTdvBFI",
-  "notes": "闪退根因修掉：网页拦截回调在 WebView 后台线程，里面读了 wv.url 触发 checkThread 崩溃；改为主线程维护网址副本，拦截里不再调用任何 WebView 方法，并整段加兜底。去广告引擎恢复默认开启"
+  "version": "3.4.0",
+  "url": "https://aka.doubaocdn.com/s/PUkWZ9llMa",
+  "notes": "浏览器改版：去掉顶栏，网页从状态栏下开始；刷新移入菜单；脚本与去广告合并为「浏览器设置」双标签页；网页密码功能整体移除"
 }
