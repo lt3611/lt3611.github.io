@@ -1,5 +1,5 @@
 {
-  "version": "3.3.5",
-  "url": "https://aka.doubaocdn.com/s/ivF3K8jMJQ",
-  "notes": "下载改走系统下载器，文件落在系统 Download 文件夹、通知栏有进度、点通知即打开，App 内下载列表显示进度与大小；脚本一键搜索改用真实网页加载 GreasyFork，绕开 403，安装后自动填 @match；点小房子改为收起浏览器并保留标签，导航页出现「继续浏览」入口，收起时点新网址在原浏览器里开新标签；选中文字点浏览、打开链接都在 App 内开新标签，不再跳系统浏览器"
+  "version": "3.3.6",
+  "url": "https://aka.doubaocdn.com/s/uYJ3KaNrVV",
+  "notes": "去广告改用 Brave 开源的 adblock-rust 引擎，原生跑 uBlock Origin 过滤语法；内置 EasyList、EasyPrivacy、uBO 自建列表、EasyList China、cjx 等 7 份约 18 万条规则，首次进浏览器后台解析一两秒；请求阶段按资源类型精确匹配，元素隐藏与 scriptlet 交给引擎，不再整页硬怼导致白屏和样式错乱；去广告面板顶部显示引擎状态，本站放行开关照旧；安装包 8.5MB 涨到约 15MB，覆盖安装数据不动"
 }
