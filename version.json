@@ -1,5 +1,5 @@
 {
-  "version": "3.3.6",
-  "url": "https://aka.doubaocdn.com/s/uYJ3KaNrVV",
-  "notes": "去广告改用 Brave 开源的 adblock-rust 引擎，原生跑 uBlock Origin 过滤语法；内置 EasyList、EasyPrivacy、uBO 自建列表、EasyList China、cjx 等 7 份约 18 万条规则，首次进浏览器后台解析一两秒；请求阶段按资源类型精确匹配，元素隐藏与 scriptlet 交给引擎，不再整页硬怼导致白屏和样式错乱；去广告面板顶部显示引擎状态，本站放行开关照旧；安装包 8.5MB 涨到约 15MB，覆盖安装数据不动"
+  "version": "3.3.7",
+  "url": "https://aka.doubaocdn.com/s/BE6JrCl51r",
+  "notes": "修掉 3.3.6 点网站就闪退：原生过滤引擎解析规则递归深，工作线程栈从 1MB 提到 8MB，引擎初始化挪到 App 启动时后台做，不再等点开浏览器才解析；所有 JNI 入口加 panic 兜底，异常只让引擎自己降级；元素隐藏改异步算，主线程不再等待；原生调用出过一次 Error 就整体停用退回旧规则；新增闪退记录，去广告面板顶部能看到上次崩溃摘要。同时放开明文 HTTP，路由器、打印机、节点后台等 http://192.168.x.x 内网页面不再报 ERR_CLEARTEXT_NOT_PERMITTED"
 }
