@@ -1,1 +1,1 @@
-{"version":"3.4.27","url":"https://aka.doubaocdn.com/s/J5ZGd9WjNl","notes":"桌面卡片精简为 5 张，全部统一 5×2：天气·时间、日历·农历倒计时、时间·农历·天气、记账明细、时间天气农历+记账；删除方卡与细条；全透明底白字，只能横向拉宽。"}
+{"version":"3.4.28","url":"https://aka.doubaocdn.com/s/DfAnsDXSFG","notes":"内置浏览器修好网页「复制链接」：navigator.clipboard 与 execCommand(copy) 都改走系统剪贴板，页面复制按钮不再提示失败。"}
