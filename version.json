@@ -1,1 +1,1 @@
-{"version":"3.4.22","url":"https://aka.doubaocdn.com/s/EVlUj3kuSX","notes":"桌面卡片排查版：五张新卡改为纯色底+文字分隔，兼容性最高，先保证能加载；加载失败会显示自绘提示并带出原因。"}
+{"version":"3.4.23","url":"https://aka.doubaocdn.com/s/xooYNmLEQO","notes":"桌面卡片按真机 4 列宽度重排，字号缩小不再截断；点击分区跳转（时间/农历→日历、天气→天气、记账→记账）；修正干支多一个「日」。"}
