@@ -1,1 +1,1 @@
-{"version":"3.4.24","url":"https://aka.doubaocdn.com/s/sA0oZKu0U2","notes":"桌面卡片全部改为全透明底、白字阴影，去掉上下内边距让内容铺满整卡；字号整体放大一档。"}
+{"version":"3.4.25","url":"https://aka.doubaocdn.com/s/HYXFVPC94x","notes":"桌面卡片不再纵向拉伸：高度锁定为内容所需（时间农历天气卡 1 行、记账明细与三栏卡 2 行、方卡 4 行），只能横向拉宽，避免上下大片空白。"}
