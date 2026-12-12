@@ -1,5 +1,5 @@
 {
-  "version": "3.4.11",
-  "url": "https://aka.doubaocdn.com/s/gEoXXI6WCN",
-  "notes": "修浏览器加载慢：去广告判定加缓存、超时降到80ms即放行、引擎关闭时不再查旧规则表、规则预热移到后台；页面有内容即撤加载遮罩"
+  "version": "3.4.12",
+  "url": "https://aka.doubaocdn.com/s/ua3Vsqj2Sq",
+  "notes": "加载遮罩改延时：1.2 秒内页面画出来就不盖，恢复渐进渲染；真白着才盖并给系统浏览器/停止加载"
 }
