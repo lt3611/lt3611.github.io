@@ -1,5 +1,1 @@
-{
-  "version": "3.4.13",
-  "url": "https://aka.doubaocdn.com/s/Vod7mbFJav",
-  "notes": "去掉加载遮罩与转圈，不再等待，页面直接渐进渲染；正常模式下整页让出状态栏"
-}
+{"version":"3.4.14","url":"https://aka.doubaocdn.com/s/I22CTLqpH8","notes":"实况预报恢复曲线/小时二选一：曲线回到 6 个半小时点、大中小刻度、按降水概率画、点上带天气图标；小时改横滑卡片；提示行不再被卡片圆角切掉。导航搜索框加了扫码。"}
