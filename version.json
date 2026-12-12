@@ -1,5 +1,5 @@
 {
-  "version": "3.4.12",
-  "url": "https://aka.doubaocdn.com/s/ua3Vsqj2Sq",
-  "notes": "加载遮罩改延时：1.2 秒内页面画出来就不盖，恢复渐进渲染；真白着才盖并给系统浏览器/停止加载"
+  "version": "3.4.13",
+  "url": "https://aka.doubaocdn.com/s/Vod7mbFJav",
+  "notes": "去掉加载遮罩与转圈，不再等待，页面直接渐进渲染；正常模式下整页让出状态栏"
 }
