@@ -1,6 +1,1 @@
-{
-  "version": "3.4.40",
-  "url": "https://aka.doubaocdn.com/s/dR5xmW8COL",
-  "notes": "修好桌面卡片的「系统时钟」：原来只发展示闹钟的 intent，很多国产 ROM 不认；现在依次试展示闹钟 / 计时器 / clock://alarm，再不行扫时钟类 App 直接拉起，补了 Android 11+ 的 queries 声明。",
-  "code": 94
-}
+{"version":"3.4.41","code":95,"url":"https://aka.doubaocdn.com/s/GDkP4VxJvQ","notes":"桌面卡 5×1 / 新增 5×2 搜索卡"}
