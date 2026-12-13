@@ -1,1 +1,1 @@
-{"version":"3.4.29","url":"https://aka.doubaocdn.com/s/1ws1Wjvi7D","notes":"桌面卡片：天气图标换成自绘矢量图标（emoji 在部分机型变灰方块已解决）；农历干支换成节日倒计时（距元旦 N 天 + 日期）；文字整体放大近一倍。"}
+{"version":"3.4.30","url":"https://aka.doubaocdn.com/s/PTUIIcjRO3","notes":"桌面卡片倒计时与日历页同源：软件里切成「生日」（或指定某条生日/提醒），卡片立刻跟着显示「母亲生日 7 天」；增删生日提醒也会自动刷新卡片。"}
