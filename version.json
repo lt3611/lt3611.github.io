@@ -1,1 +1,1 @@
-{"version":"3.4.31","url":"https://aka.doubaocdn.com/s/QwZNhy09J6","notes":"卡片倒计时字号调小，不再抢时间的主视觉；正下方那行从节日日期换成农历（农历 冬月初五 · 辛酉日）。"}
+{"version":"3.4.32","url":"https://aka.doubaocdn.com/s/XFAqO4fRPM","notes":"卡片细节：农历行去掉干支，只留「农历 冬月初五」，字号与上面阳历一致；天气不再显示更新时间。"}
