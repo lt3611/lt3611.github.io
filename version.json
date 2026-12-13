@@ -1,1 +1,1 @@
-{"version":"3.4.28","url":"https://aka.doubaocdn.com/s/DfAnsDXSFG","notes":"内置浏览器修好网页「复制链接」：navigator.clipboard 与 execCommand(copy) 都改走系统剪贴板，页面复制按钮不再提示失败。"}
+{"version":"3.4.29","url":"https://aka.doubaocdn.com/s/1ws1Wjvi7D","notes":"桌面卡片：天气图标换成自绘矢量图标（emoji 在部分机型变灰方块已解决）；农历干支换成节日倒计时（距元旦 N 天 + 日期）；文字整体放大近一倍。"}
