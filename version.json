@@ -1,1 +1,1 @@
-{"version":"3.4.34","url":"https://aka.doubaocdn.com/s/ac4qyH7j7W","notes":"天气页雨效重做：改成挂在玻璃上的水珠，形状随机、上淡下实、不拉丝；多数静止，少数挂不住往下划并留下细水痕。"}
+{"version":"3.4.35","url":"https://aka.doubaocdn.com/s/wYK9OdMnOS","notes":"晴天加暖色浮尘颗粒（按网页版参数，45 颗、大小随景深、缓慢上飘带呼吸明暗）；多云白天改用同一套暖颗粒，去掉灰色云团；阴天云团压淡。"}
