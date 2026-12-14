@@ -1,1 +1,1 @@
-{"version": "3.4.59", "code": 113, "url": "https://aka.doubaocdn.com/s/rVJ2TMyzqN", "notes": "天气页逐条照老版：预报行标签与文字同列右对齐、温度整串不折行、小时卡回到126dp、提示语完整套用老版规则、近日预报曲线视图改为7列折线、实况曲线尺寸照抄、晴天粒子加强、首屏淡入"}
+{"version": "3.4.60", "code": 114, "url": "https://aka.doubaocdn.com/s/bGDgkeFH1F", "notes": "点体感只重拉当前城市不再换回本地、进天气设置不弹提示、去掉提示语下横线、近日预报左右各10dp、列表/曲线胶囊按老版22dp"}
