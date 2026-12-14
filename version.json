@@ -1,1 +1,1 @@
-{"version":"3.4.55","code":109,"url":"https://aka.doubaocdn.com/s/ecPlmmTIxU","notes":"天气粒子按老版网页全量移植：阴天大团云雾蒙蒙，雨/雪/星/尘全部对齐老参数；粒子只铺顶部卡片并渐隐"}
+{"version":"3.4.56","code":110,"url":"https://aka.doubaocdn.com/s/zPMm8fUKz5","notes":"修好天气页上下滑动花屏：特效层变成顶部卡片自己的背景，跟卡片一起滚；底部渐隐收到 90%"}
