@@ -1,1 +1,1 @@
-{"version": "3.4.60", "code": 114, "url": "https://aka.doubaocdn.com/s/bGDgkeFH1F", "notes": "点体感只重拉当前城市不再换回本地、进天气设置不弹提示、去掉提示语下横线、近日预报左右各10dp、列表/曲线胶囊按老版22dp"}
+{"version": "3.4.61", "code": 115, "url": "https://aka.doubaocdn.com/s/w3DiwDKtaE", "notes": "去掉天气卡 1dp 边框；左右按老版补 8dp 外沿、卡内内容统一离边 18dp；近日预报两根温度曲线改粉/青、中间白天夜间对半居中；修好切城市闪晴天粒子、粒子铺半屏、阴天显示太阳"}
