@@ -1,1 +1,1 @@
-{"version": "3.4.64", "code": 118, "url": "https://aka.doubaocdn.com/s/Tf3MKaRjoB", "notes": "桌面卡记账按内容取宽，不再留左边空白；倒计时文字右对齐，空白挪到时间与春节之间，右端温度图标仍贴边"}
+{"version": "3.4.65", "code": 119, "url": "https://aka.doubaocdn.com/s/mbId8yl3JH", "notes": "桌面卡份数改成按总体长度算：1 份 = 卡片宽 1/20，20 份铺满整行，不满 20 份右边留白、超过自动压回；记账默认按内容取宽不留空白"}
