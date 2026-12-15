@@ -1,10 +1,10 @@
 {
   "version": "3.4.71",
   "code": 125,
-  "url": "https://aka.doubaocdn.com/s/5tVqFo7YBb",
-  "notes": "换成新的小工具组件：删掉旧的两张卡，从小工具列表里重新添加「记账卡·宽度新版」「时间农历·宽度新版」。新组件会让桌面重新加载布局，宽度滑块才可能生效。",
-  "versionName": "3.4.73",
-  "versionCode": 127,
+  "url": "https://aka.doubaocdn.com/s/5oBcMmz5y1",
+  "notes": "找到真凶：桌面(WRemoteViews)只允许创建带 @RemoteView 注解的自定义控件，自绘容器缺注解一直静默失败、退回旧视图。已补注解并取消旧布局兜底，宽度滑块这次应该真的生效。",
+  "versionName": "3.4.74",
+  "versionCode": 128,
   "size": "约 12MB",
   "force": false
 }
