@@ -1,10 +1,10 @@
 {
   "version": "3.4.71",
   "code": 125,
-  "url": "https://aka.doubaocdn.com/s/5oBcMmz5y1",
-  "notes": "找到真凶：桌面(WRemoteViews)只允许创建带 @RemoteView 注解的自定义控件，自绘容器缺注解一直静默失败、退回旧视图。已补注解并取消旧布局兜底，宽度滑块这次应该真的生效。",
-  "versionName": "3.4.74",
-  "versionCode": 128,
+  "url": "https://aka.doubaocdn.com/s/VQVP7AkeMx",
+  "notes": "桌面卡改成整张画成图片交给 ImageView：不再用自定义控件（桌面会创建失败），宽度百分比/字号/块开关全部照旧生效。窄到 0% 的块真的空掉。",
+  "versionName": "3.4.75",
+  "versionCode": 129,
   "size": "约 12MB",
   "force": false
 }
