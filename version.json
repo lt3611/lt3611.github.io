@@ -1,6 +1,6 @@
 {
-  "version": "3.4.79",
-  "versionCode": 133,
-  "apk": "https://aka.doubaocdn.com/s/EeVlaL92iH",
-  "notes": "浏览器更多菜单改为齿轮，直接进「设置 → 浏览」；下载文件搬进设置页，可查看/打开/删除"
+  "version": "3.4.80",
+  "versionCode": 134,
+  "apk": "https://aka.doubaocdn.com/s/kNGwfr6CUN",
+  "notes": "下载文件名不再丢后缀；设置→浏览→下载文件里可一键补齐历史无后缀文件的类型"
 }
