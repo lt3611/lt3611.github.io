@@ -1,10 +1,10 @@
 {
   "version": "3.4.71",
   "code": 125,
-  "url": "https://aka.doubaocdn.com/s/VQVP7AkeMx",
-  "notes": "桌面卡改成整张画成图片交给 ImageView：不再用自定义控件（桌面会创建失败），宽度百分比/字号/块开关全部照旧生效。窄到 0% 的块真的空掉。",
-  "versionName": "3.4.75",
-  "versionCode": 129,
+  "url": "https://aka.doubaocdn.com/s/tElks8wVrI",
+  "notes": "修天气图标（矢量图必须当 Drawable 画，之前解成空图）；块变窄时文字自动缩字号不再被裁；阴影加重。",
+  "versionName": "3.4.76",
+  "versionCode": 130,
   "size": "约 12MB",
   "force": false
 }
