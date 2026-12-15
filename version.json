@@ -1,10 +1,6 @@
 {
-  "version": "3.4.71",
-  "code": 125,
-  "url": "https://aka.doubaocdn.com/s/3D1UjSgpt5",
-  "notes": "浏览器下载整理：十六进制文件名改成「站点-时间.后缀」；同一链接已下载过不再重复下一份；列表里同地址只显示一条。",
-  "versionName": "3.4.78",
-  "versionCode": 132,
-  "size": "约 12MB",
-  "force": false
+  "version": "3.4.79",
+  "versionCode": 133,
+  "apk": "https://aka.doubaocdn.com/s/EeVlaL92iH",
+  "notes": "浏览器更多菜单改为齿轮，直接进「设置 → 浏览」；下载文件搬进设置页，可查看/打开/删除"
 }
