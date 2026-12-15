@@ -1,1 +1,1 @@
-{"version": "3.4.70", "code": 124, "url": "https://aka.doubaocdn.com/s/lH3a5MIxc9", "notes": "桌面卡四块宽度改成合计恒为 100%：拖宽一块其他三块自动让位，0% 仍可窄到看不见文字。"}
+{"version": "3.4.71", "code": 125, "url": "https://aka.doubaocdn.com/s/qc9c4SzVAl", "notes": "取证版：卡片左上角红字显示收到的百分比字符串与可用宽度。"}
