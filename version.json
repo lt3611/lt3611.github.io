@@ -1,1 +1,1 @@
-{"version": "3.4.62", "code": 116, "url": "https://aka.doubaocdn.com/s/W50I2d22Zi", "notes": "修好天气预警（老接口已下线一律返回 403，换新版 weatheralert 接口，命中时红字提示）；桌面卡记账可按桌面网格再压半格（约 36dp），省出的宽度分给倒计时/天气，设置里开关默认开；份数滑杆改成 0.5 步进"}
+{"version": "3.4.63", "code": 117, "url": "https://aka.doubaocdn.com/s/zb9pHn5Yjm", "notes": "修好「记账再压半格」没效果：记账/倒计时块带 layout_weight 导致代码设的宽度被无视，安卓12+ 换无 weight 专用布局，四块宽度按份数精确给，压半格后左边界真的往里收"}
