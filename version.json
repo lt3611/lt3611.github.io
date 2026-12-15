@@ -1,10 +1,10 @@
 {
   "version": "3.4.71",
   "code": 125,
-  "url": "https://aka.doubaocdn.com/s/bXPaU4ZcV0",
-  "notes": "取证版2：卡片第二行会显示 A:时间|倒计时|记账|天气（App 发出去的宽度百分比）。若卡片真的用上了自绘布局，这行会被改写成 B:…（卡片收到的百分比）。",
-  "versionName": "3.4.72",
-  "versionCode": 126,
+  "url": "https://aka.doubaocdn.com/s/5tVqFo7YBb",
+  "notes": "换成新的小工具组件：删掉旧的两张卡，从小工具列表里重新添加「记账卡·宽度新版」「时间农历·宽度新版」。新组件会让桌面重新加载布局，宽度滑块才可能生效。",
+  "versionName": "3.4.73",
+  "versionCode": 127,
   "size": "约 12MB",
   "force": false
 }
