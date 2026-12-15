@@ -1,10 +1,10 @@
 {
   "version": "3.4.71",
   "code": 125,
-  "url": "https://aka.doubaocdn.com/s/tElks8wVrI",
-  "notes": "修天气图标（矢量图必须当 Drawable 画，之前解成空图）；块变窄时文字自动缩字号不再被裁；阴影加重。",
-  "versionName": "3.4.76",
-  "versionCode": 130,
+  "url": "https://aka.doubaocdn.com/s/kWzvW9L42W",
+  "notes": "「本月」开关修好；倒计时·记账居中；日期/农历/本月副行统一 10sp 同基线；每块按自身宽度定字号，不再整卡被拉伸或缩小。",
+  "versionName": "3.4.77",
+  "versionCode": 131,
   "size": "约 12MB",
   "force": false
 }
