@@ -1,1 +1,1 @@
-{"version": "3.4.67", "code": 121, "url": "https://aka.doubaocdn.com/s/5gH1TRpq2m", "notes": "桌面卡宽度终于真生效：根布局换成自写的 WtRowLayout，按百分比自己量宽自己摆位，0% 真的量成 0 像素（文字看不见），超 100% 自动压回、不足 100% 右边留白；两张卡都走这套。"}
+{"version": "3.4.68", "code": 122, "url": "https://aka.doubaocdn.com/s/kkH37b3JXs", "notes": "桌面卡宽度真生效：百分比改走隐藏文本（setTextViewText）传给 WtRowLayout，由它自己按百分比量宽；设 0% 那块真的 0 像素、文字消失。"}
