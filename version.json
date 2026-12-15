@@ -1,1 +1,1 @@
-{"version": "3.4.63", "code": 117, "url": "https://aka.doubaocdn.com/s/zb9pHn5Yjm", "notes": "修好「记账再压半格」没效果：记账/倒计时块带 layout_weight 导致代码设的宽度被无视，安卓12+ 换无 weight 专用布局，四块宽度按份数精确给，压半格后左边界真的往里收"}
+{"version": "3.4.64", "code": 118, "url": "https://aka.doubaocdn.com/s/Tf3MKaRjoB", "notes": "桌面卡记账按内容取宽，不再留左边空白；倒计时文字右对齐，空白挪到时间与春节之间，右端温度图标仍贴边"}
