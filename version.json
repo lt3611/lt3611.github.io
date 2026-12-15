@@ -1,1 +1,1 @@
-{"version": "3.4.69", "code": 123, "url": "https://aka.doubaocdn.com/s/vBUuiObBEh", "notes": "桌面卡宽度修复：findViewWithTag 取不到隐藏文本（tag 是 SpannedString，和 String 不相等），改成按 id 找 + 扫子视图兜底，0% 应该真的归零。"}
+{"version": "3.4.70", "code": 124, "url": "https://aka.doubaocdn.com/s/lH3a5MIxc9", "notes": "桌面卡四块宽度改成合计恒为 100%：拖宽一块其他三块自动让位，0% 仍可窄到看不见文字。"}
