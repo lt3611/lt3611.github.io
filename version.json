@@ -1,6 +1,6 @@
 {
-  "version": "3.4.90",
-  "versionCode": 144,
-  "url": "https://aka.doubaocdn.com/s/IXZVUVOUZv",
-  "notes": "所有天气背景特效统一铺满：从屏幕最顶（状态栏后面）到顶部卡片底，左右贴屏；晴/多云/阴/雨/雪/雾一致"
+  "version": "3.4.91",
+  "versionCode": 145,
+  "url": "https://aka.doubaocdn.com/s/0qKfL9mmTo",
+  "notes": "天气背景特效切页签不乱跳；桌面卡「晴」锁在温度下方居中、倒计时天数与右侧文字顶部齐平；桌面设置改外观/组合/点击三分组；新增「我的组合」自定义组件，可调块顺序并一键放到桌面。"
 }
