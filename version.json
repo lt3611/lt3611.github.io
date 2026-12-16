@@ -1,6 +1,6 @@
 {
-  "version": "3.4.91",
-  "versionCode": 145,
-  "url": "https://aka.doubaocdn.com/s/0qKfL9mmTo",
-  "notes": "天气背景特效切页签不乱跳；桌面卡「晴」锁在温度下方居中、倒计时天数与右侧文字顶部齐平；桌面设置改外观/组合/点击三分组；新增「我的组合」自定义组件，可调块顺序并一键放到桌面。"
+  "version": "3.4.92",
+  "versionCode": 146,
+  "url": "https://aka.doubaocdn.com/s/H7tgZcU6Pe",
+  "notes": "晴天背景加了暖黄光尘，看得见颗粒了；阴天云团改按屏宽算尺寸、铺得更匀，边缘淡入淡出不再瞬移跳位。"
 }
