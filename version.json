@@ -1,6 +1,6 @@
 {
-  "version": "3.4.96",
-  "versionCode": 150,
-  "url": "https://aka.doubaocdn.com/s/oksw22Ypx4",
-  "notes": "修：多云/阴/雨先按天气选云层图，只有晴天才分蓝天与星空；黎明前后不再误给星空"
+  "version": "3.4.97",
+  "versionCode": 151,
+  "url": "https://aka.doubaocdn.com/s/NohvMtOssu",
+  "notes": "天气码统一到一张表：多云/阴/雨/雷/雪昼夜都是云层图，只有晴天分蓝天星空，日出日落前后一小时按白天算；点下载不再留空白页。"
 }
