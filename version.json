@@ -1,6 +1,6 @@
 {
-  "version": "3.4.89",
-  "versionCode": 143,
-  "url": "https://aka.doubaocdn.com/s/R3nqJahTEB",
-  "notes": "天气特效层铺满顶部和两边后切页花屏/重影的问题修掉了（去掉离屏 DstIn 合层，底部淡出改乘 alpha，整层跟滚动同位移）。桌面卡片天气块补一行天气文字，字号和其他副行一致。GitHub 汉化词典扩到 225 条，登录/注册页整页可翻，已装的插件启动时自动刷成最新代码。"
+  "version": "3.4.90",
+  "versionCode": 144,
+  "url": "https://aka.doubaocdn.com/s/IXZVUVOUZv",
+  "notes": "所有天气背景特效统一铺满：从屏幕最顶（状态栏后面）到顶部卡片底，左右贴屏；晴/多云/阴/雨/雪/雾一致"
 }
