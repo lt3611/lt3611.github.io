@@ -1,6 +1,6 @@
 {
-  "version": "3.4.95",
-  "versionCode": 149,
-  "url": "https://aka.doubaocdn.com/s/0uvbsX1K0D",
-  "notes": "天气页换真实天空照片背景（晴/多云/夜），文字转白带投影，底部渐隐；下载：直链文件不再跳空白页"
+  "version": "3.4.96",
+  "versionCode": 150,
+  "url": "https://aka.doubaocdn.com/s/oksw22Ypx4",
+  "notes": "修：多云/阴/雨先按天气选云层图，只有晴天才分蓝天与星空；黎明前后不再误给星空"
 }
