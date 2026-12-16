@@ -1,6 +1,6 @@
 {
-  "version": "3.4.88",
-  "versionCode": 142,
-  "url": "https://aka.doubaocdn.com/s/tFDah8i8jE",
-  "notes": "装脚本改成多源搜索：GreasyFork 和脚本猫同时查、结果合并去重，GreasyFork 被墙也能搜到。两排筛选：来源（全部/GreasyFork/脚本猫，各带条数）+ 站点（不限站点/GitHub/当前站点）。顺带修「插件 / 脚本」底栏文字挤成竖排、开关关闭态看不见。"
+  "version": "3.4.89",
+  "versionCode": 143,
+  "url": "https://aka.doubaocdn.com/s/R3nqJahTEB",
+  "notes": "天气特效层铺满顶部和两边后切页花屏/重影的问题修掉了（去掉离屏 DstIn 合层，底部淡出改乘 alpha，整层跟滚动同位移）。桌面卡片天气块补一行天气文字，字号和其他副行一致。GitHub 汉化词典扩到 225 条，登录/注册页整页可翻，已装的插件启动时自动刷成最新代码。"
 }
