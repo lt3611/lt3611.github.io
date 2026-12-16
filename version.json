@@ -1,6 +1,6 @@
 {
-  "version": "3.4.93",
-  "versionCode": 147,
-  "url": "https://aka.doubaocdn.com/s/ob0OU4EKdp",
-  "notes": "晴天夜里也保留上升光尘、浅底换成饱和琥珀，不再看不见；下载改由 App 自己连接，不再卡「等待中」，失败的能点「重下」并显示原因。"
+  "version": "3.4.94",
+  "versionCode": 148,
+  "url": "https://aka.doubaocdn.com/s/zepcrAshk4",
+  "notes": "下载去重：同一链接只留一条，已在下的接上、已下过的直接打开；夜间浅底特效配色统一"
 }
