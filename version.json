@@ -1,6 +1,6 @@
 {
-  "version": "3.4.86",
-  "versionCode": 140,
-  "url": "https://aka.doubaocdn.com/s/V0vbxfA40G",
-  "notes": "阴天重调：云团透明度 0.09–0.15（16 团、半径 80–150dp），另外顶部铺一层竖向灰雾（顶 0.80 → 35% 高 0.50 → 75% 高 0.16 → 底 0），天看着压得低。"
+  "version": "3.4.87",
+  "versionCode": 141,
+  "url": "https://aka.doubaocdn.com/s/XarhjbZJQL",
+  "notes": "浏览器加「插件 / 脚本」入口：内置 GitHub 汉化、GitHub 去横幅，开关一键装卸、装完自动刷新；下面就是原来的油猴脚本列表。装脚本支持一键搜索，输入关键词直接查 GreasyFork 按安装量排序，点「装」自动抓取 .user.js 并启用。"
 }
