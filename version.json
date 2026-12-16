@@ -1,6 +1,6 @@
 {
-  "version": "3.4.87",
-  "versionCode": 141,
-  "url": "https://aka.doubaocdn.com/s/XarhjbZJQL",
-  "notes": "浏览器加「插件 / 脚本」入口：内置 GitHub 汉化、GitHub 去横幅，开关一键装卸、装完自动刷新；下面就是原来的油猴脚本列表。装脚本支持一键搜索，输入关键词直接查 GreasyFork 按安装量排序，点「装」自动抓取 .user.js 并启用。"
+  "version": "3.4.88",
+  "versionCode": 142,
+  "url": "https://aka.doubaocdn.com/s/tFDah8i8jE",
+  "notes": "装脚本改成多源搜索：GreasyFork 和脚本猫同时查、结果合并去重，GreasyFork 被墙也能搜到。两排筛选：来源（全部/GreasyFork/脚本猫，各带条数）+ 站点（不限站点/GitHub/当前站点）。顺带修「插件 / 脚本」底栏文字挤成竖排、开关关闭态看不见。"
 }
