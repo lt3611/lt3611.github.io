@@ -1,6 +1,6 @@
 {
-  "version": "3.4.94",
-  "versionCode": 148,
-  "url": "https://aka.doubaocdn.com/s/zepcrAshk4",
-  "notes": "下载去重：同一链接只留一条，已在下的接上、已下过的直接打开；夜间浅底特效配色统一"
+  "version": "3.4.95",
+  "versionCode": 149,
+  "url": "https://aka.doubaocdn.com/s/MItq283Xgt",
+  "notes": "下载随时能重下：列表每条都有「重下」（已完成的一起清旧文件重来，不再多出 (1).apk）；详情页加「重新下载」；版本弹窗失败后按钮变「重新下载」。"
 }
